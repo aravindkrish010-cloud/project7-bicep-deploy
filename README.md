@@ -1,3 +1,4 @@
+
 # Project 7: Automated Azure Resource Deployment with Bicep
 
 ## What this project does
@@ -29,3 +30,7 @@ Instead of manually clicking through the Azure Portal to create resources, this 
 
 ## Cost note
 This project used Azure's free tier (Standard_LRS, cheapest storage tier). Resources were torn down after testing to avoid any charges.
+
+# project7-bicep-deploy
+Automated Azure resource deployment using Bicep
+9c3d5104c6539a87266286a7d02580e8c8463c01
